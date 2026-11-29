@@ -12,3 +12,6 @@ function isPalindrome(string) {
 
   return normalized === reversed;
 }
+
+checkStringLength('проверяемая строка', 20);
+isPalindrome('топот');
