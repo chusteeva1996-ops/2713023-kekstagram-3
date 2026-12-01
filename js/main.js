@@ -39,7 +39,7 @@ const createComment = () => {
   if (getRandomInteger(1, 2) === 2) {
     const secondSentence = getRandomArrayElement(MESSAGES);
     if (secondSentence !== message) {
-      message = message + ' ' + secondSentence;
+      message = `${message} ${secondSentence}`;
     }
   }
 
